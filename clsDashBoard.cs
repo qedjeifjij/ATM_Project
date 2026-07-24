@@ -62,8 +62,8 @@ namespace ATM_Windows_Form
 
         private void PBCheckBalance_Click(object sender, EventArgs e)
         {
-            MessageBox.Show($"Your Amount Balance is {_Client.AmountBalance}", "Check Your Amount Balance", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show($"Your Amount Balance is {_Client.AmountBalance}", "Check Your Amount Balance..", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
-
+        
     }
 }
